@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chengai1106.github.io/punchmark-legal/sitemap.xml
